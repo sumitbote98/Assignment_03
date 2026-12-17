@@ -1,0 +1,87 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #eaf1f8;
+}
+
+header {
+    background-color: #12365b;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+h1 {
+    color: #12365b;
+    text-align: center;
+    margin-top: 35px;
+}
+
+.subtitle {
+    color: gray;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Admission form middle box */
+
+form {
+    background-color: white;
+    width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 8px lightgray;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid lightgray;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #12365b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #24527e;
+}
+
+footer {
+    background-color: #12365b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    form {
+        width: 85%;
+        padding: 20px;
+    }
+}

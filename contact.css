@@ -1,0 +1,40 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f2f5fa;
+    text-align: center;
+}
+
+header {
+    background-color: #12365b;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+h1 {
+    color: #12365b;
+    margin-top: 40px;
+}
+
+.contact {
+    background-color: white;
+    width: 400px;
+    margin: 30px auto;
+    padding: 30px;
+    box-shadow: 0 0 5px gray;
+}
+
+footer {
+    background-color: #12365b;
+    color: white;
+    padding: 20px;
+}
